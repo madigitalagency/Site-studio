@@ -1,0 +1,95 @@
+{
+  "slug": "louis-xiv-2026",
+  "titre": {
+    "fr": "Louis XIV (mais en 2026)",
+    "en": "Louis XIV (but in 2026)"
+  },
+  "pitch": {
+    "fr": "Le Roi-Soleil lance un LIVE dans la galerie des Glaces, fait jaillir les fontaines depuis son téléphone et mixe sous le feu d'artifice. Le soleil n'apprécie pas.",
+    "en": "The Sun King starts a live stream in the Hall of Mirrors, sets off the fountains from his phone and DJs under the fireworks. The sun does not appreciate it."
+  },
+  "format": "saynete",
+  "univers": [
+    "comedie-saynetes"
+  ],
+  "rendu": "photorealiste",
+  "duree_s": {
+    "fr": 27.5
+  },
+  "orientations": [
+    "9:16"
+  ],
+  "langues": [
+    "fr"
+  ],
+  "date_publication": "2026-11-06",
+  "heure_publication": "19:00",
+  "statut": "publie",
+  "une": false,
+  "roger": false,
+  "annexe": false,
+  "fiche": true,
+  "vitrine": false,
+  "media": {
+    "poster": "poster-916",
+    "v916": {
+      "fr": "v916-fr"
+    },
+    "teaser": "teaser.mp4"
+  },
+  "sources_media": {
+    "v916-fr": "C:/Users/moura/Dropbox/Perso/Claude/Claude/02_DOMAINES_VIE/06_MA_Digital_Agency/Studio/Louis_XIV_2026/06_montage/louis_xiv_V1_BO_Suno.mp4"
+  },
+  "coulisses": {
+    "texte": {
+      "fr": "**L'idée.** Plonger un personnage de l'Histoire de France dans le monde de 2026, sans un mot. Dix-huit plans courts, un objet anachronique dans chacun, puis une chute : à l'aube, le roi attrape le soleil et tout bascule dans le noir.\n\n**Ce qui était difficile.** Garder le même visage d'un plan à l'autre, et de l'action dans chaque plan pour éviter l'effet de photo animée. On ne garde qu'environ 1,3 seconde de chaque prise de 5 secondes, au pic du geste. C'est aussi ce choix des points de coupe qui écarte les défauts des prises.\n\n**Ce qu'on a appris.** Sur un montage aussi rapide, le tempo se décide à partir des coupes. Une coupe toutes les 1,33 seconde donne 90 battements par minute, et la musique originale a été calée sur ce tempo.",
+      "en": "**The idea.** Drop a figure from French history into the world of 2026, without a word. Eighteen short shots, an anachronistic object in each, then a punchline: at dawn, the king grabs the sun and everything goes black.\n\n**What was hard.** Keeping the same face from shot to shot, and action in every shot to avoid the animated-photo effect. Only about 1.3 seconds of each 5-second take is kept, at the peak of the gesture. That choice of cut points also leaves out the flaws in the takes.\n\n**What we learned.** On an edit this fast, the tempo is decided from the cuts. One cut every 1.33 seconds gives 90 beats per minute, and the original music was fitted to that tempo."
+    },
+    "genere": {
+      "fr": [
+        "images",
+        "animation des plans",
+        "musique"
+      ],
+      "en": [
+        "images",
+        "shot animation",
+        "music"
+      ]
+    },
+    "manuel": {
+      "fr": [
+        "écriture",
+        "choix des plans",
+        "montage",
+        "calage de la musique"
+      ],
+      "en": [
+        "writing",
+        "shot selection",
+        "editing",
+        "music sync"
+      ]
+    },
+    "images": [],
+    "chiffre": {
+      "fr": "18 plans en 27 secondes, une coupe toutes les 1,33 seconde environ.",
+      "en": "18 shots in 27 seconds, a cut about every 1.33 seconds."
+    }
+  },
+  "notions": [
+    "anachronisme",
+    "accroche",
+    "musique-generee"
+  ],
+  "carnet": null,
+  "sources": [],
+  "liens": {
+    "instagram": "https://www.instagram.com/reel/DfaMz5ZIAYL/",
+    "tiktok": null
+  },
+  "mention_ia": {
+    "fr": "Images, animation et musique générées par IA. Fiction.",
+    "en": "AI-generated images, animation and music. Fiction."
+  }
+}

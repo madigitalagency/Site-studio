@@ -1,0 +1,102 @@
+{
+  "slug": "therese-humbert",
+  "titre": {
+    "fr": "Thérèse Humbert, le coffre vide",
+    "en": "Thérèse Humbert, the empty safe"
+  },
+  "pitch": {
+    "fr": "Le coffre-fort le plus célèbre de France était vide. Thérèse Humbert a vécu vingt ans à crédit sur un héritage imaginaire, et trois juridictions l'ont crue.",
+    "en": "The most famous safe in France was empty. Thérèse Humbert lived on credit for twenty years on an imaginary inheritance, and three courts believed her."
+  },
+  "format": "archive-narree",
+  "univers": [
+    "histoire-archives"
+  ],
+  "rendu": "photorealiste",
+  "orientations": [
+    "9:16"
+  ],
+  "langues": [
+    "fr"
+  ],
+  "statut": "publie",
+  "une": false,
+  "roger": false,
+  "annexe": false,
+  "fiche": true,
+  "vitrine": false,
+  "media": {
+    "poster": "poster-916",
+    "v916": {
+      "fr": "v916-fr"
+    },
+    "teaser": "teaser.mp4"
+  },
+  "carnet": null,
+  "duree_s": {
+    "fr": 43.2
+  },
+  "date_publication": "2026-12-11",
+  "heure_publication": "17:14",
+  "notions": [
+    "look-d-archive",
+    "voix-de-synthese"
+  ],
+  "sources": [
+    {
+      "titre": "H. Spurling, La Grande Thérèse"
+    },
+    {
+      "titre": "La Croix et Le Petit Journal, 1903"
+    }
+  ],
+  "liens": {
+    "instagram": "https://www.instagram.com/reel/Dg0O5mXhfVb/",
+    "tiktok": null
+  },
+  "mention_ia": {
+    "fr": "Archives du domaine public (Wikimedia Commons). Reconstitution illustrée par IA. Histoire vraie.",
+    "en": "Public-domain archives (Wikimedia Commons). Reconstruction illustrated by AI. True story."
+  },
+  "sources_media": {
+    "v916-fr": "C:/Users/moura/Dropbox/Perso/Claude/Claude/02_DOMAINES_VIE/06_MA_Digital_Agency/Studio/Histoires_vraies/Pilote_01_Therese_Humbert/06_montage/Therese_Humbert_V2_courte.mp4"
+  },
+  "coulisses": {
+    "texte": {
+      "fr": "**L'idée.** Premier épisode d'une série d'histoires vraies : Thérèse Humbert, qui a vécu vingt ans à crédit sur un héritage imaginaire enfermé dans un coffre-fort, jusqu'à son ouverture le 9 mai 1902.\n\n**Ce qui était difficile.** Séparer ce qui est sûr (le coffre, la fuite, le procès de 1903) de ce qui relève de la légende, et mêler des archives du domaine public à une reconstitution illustrée, sans jamais faire passer l'une pour l'autre.\n\n**Ce qu'on a appris.** Une version courte de 45 secondes est sortie d'abord ; une version longue existe pour un usage plus posé.",
+      "en": "**The idea.** First episode of a true-story series: Thérèse Humbert, who lived on credit for twenty years on an imaginary inheritance locked in a safe, until it was opened on 9 May 1902.\n\n**What was hard.** Separating what is certain (the safe, the escape, the 1903 trial) from legend, and mixing public-domain archives with an illustrated reconstruction without ever passing one off as the other.\n\n**What we learned.** A short 45-second version came out first; a longer version exists for a calmer setting."
+    },
+    "genere": {
+      "fr": [
+        "illustrations",
+        "animation des plans",
+        "voix off"
+      ],
+      "en": [
+        "illustrations",
+        "shot animation",
+        "voice-over"
+      ]
+    },
+    "manuel": {
+      "fr": [
+        "recherche et sources",
+        "choix des archives",
+        "écriture",
+        "montage",
+        "sous-titres"
+      ],
+      "en": [
+        "research and sources",
+        "choice of archives",
+        "writing",
+        "editing",
+        "subtitles"
+      ]
+    },
+    "chiffre": {
+      "fr": "Archives du domaine public, 43 secondes.",
+      "en": "Public-domain archives, 43 seconds."
+    }
+  }
+}
