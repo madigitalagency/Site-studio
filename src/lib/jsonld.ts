@@ -14,7 +14,7 @@ export const organisation = {
   logo: SITE + '/apple-touch-icon.png',
   email: 'contact@madigitalagency.net',
   parentOrganization: { '@type': 'Organization', name: 'M&A Digital Agency', url: 'https://madigitalagency.net/' },
-  sameAs: ['https://www.instagram.com/studio.madigitalagency/'],
+  sameAs: ['https://www.instagram.com/studio.madigitalagency/', 'https://www.facebook.com/profile.php?id=1300955269775614'],
 };
 
 /** Site web déclaré à Google : le nom du site s'affiche au-dessus de l'adresse dans les résultats, même quand le titre est coupé. */
