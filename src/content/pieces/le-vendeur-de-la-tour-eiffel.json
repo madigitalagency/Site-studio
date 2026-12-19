@@ -1,0 +1,105 @@
+{
+  "slug": "le-vendeur-de-la-tour-eiffel",
+  "titre": {
+    "fr": "Le vendeur de la tour Eiffel",
+    "en": "The Eiffel Tower Seller"
+  },
+  "pitch": {
+    "fr": "Sur le pont d'Iéna, une passante achète une tour Eiffel miniature à un vendeur assis dans le froid, et lui laisse bien plus que le prix. Des années plus tard, elle pousse la porte de sa boutique.",
+    "en": "On the Pont d'Iéna, a passer-by buys a miniature Eiffel Tower from a seller sitting in the cold, and leaves him far more than the price. Years later, she walks into his shop."
+  },
+  "format": "court-metrage",
+  "univers": [
+    "drame-pouvoir"
+  ],
+  "rendu": "cinematographique",
+  "duree_s": {
+    "fr": 49
+  },
+  "orientations": [
+    "9:16"
+  ],
+  "langues": [
+    "fr"
+  ],
+  "date_publication": "2026-12-19",
+  "statut": "publie",
+  "une": false,
+  "roger": false,
+  "annexe": false,
+  "fiche": true,
+  "vitrine": false,
+  "media": {
+    "poster": "poster-916",
+    "v916": {
+      "fr": "v916-fr"
+    },
+    "teaser": "teaser.mp4"
+  },
+  "sources_media": {
+    "v916-fr": "07_VIDEOS_IA/01_STUDIO/Pieces/Le_vendeur_Tour_Eiffel/14_montage_alternatif/Montage_E_musique.mp4"
+  },
+  "coulisses": {
+    "texte": {
+      "fr": "**L'idée.** Une histoire sans un mot, en deux temps : un geste de bonté sur un pont, puis le même geste rendu des années plus tard. Tout tient dans un objet, une petite tour Eiffel, et dans un billet qu'on refuse.\n\n**Ce qui était difficile.** Tout, à cause de notre méthode. Les plans de l'hiver ont été tournés en novembre, ceux du pont refaits en décembre, avec d'autres modèles. Les visages ne tiennent pas d'un plan à l'autre, la lumière et le jeu changent entre les deux périodes, et chaque correction plan par plan en appelait une autre.\n\n**Ce qu'on a appris.** Une pièce se tourne en une seule campagne, avec une seule chaîne d'outils, et des visages et un lieu figés avant la première image. On prévisualise le film entier en images fixes avant d'animer. Et après deux reprises sur une même séquence, on la refait d'un bloc ou on arrête.",
+      "en": "**The idea.** A story without a word, in two beats: an act of kindness on a bridge, then the same act returned years later. Everything rests on one object, a small Eiffel Tower, and on a banknote that gets refused.\n\n**What was hard.** Everything, because of our method. The winter shots were made in November, the bridge redone in December with other models. Faces do not hold from shot to shot, light and acting change between the two periods, and every shot-by-shot fix called for another.\n\n**What we learned.** A piece is shot in a single campaign, with a single tool chain, with faces and location locked before the first image. We preview the whole film in stills before animating. And after two retakes of the same sequence, we redo it in one go or we stop."
+    },
+    "genere": {
+      "fr": [
+        "images",
+        "animation des plans",
+        "musique"
+      ],
+      "en": [
+        "images",
+        "shot animation",
+        "music"
+      ]
+    },
+    "manuel": {
+      "fr": [
+        "écriture",
+        "découpage",
+        "montage",
+        "mixage"
+      ],
+      "en": [
+        "writing",
+        "shot breakdown",
+        "editing",
+        "mixing"
+      ]
+    },
+    "images": [],
+    "chiffre": {
+      "fr": "9 versions de montage en six semaines.",
+      "en": "9 cuts in six weeks."
+    }
+  },
+  "notions": [
+    "raccord",
+    "coherence-de-personnage",
+    "image-de-depart"
+  ],
+  "carnet": null,
+  "sources": [],
+  "liens": {
+    "instagram": null,
+    "tiktok": null
+  },
+  "mention_ia": {
+    "fr": "Images, animation et musique générées par IA. Fiction.",
+    "en": "AI-generated images, animation and music. Fiction."
+  },
+  "heure_publication": "18:00",
+  "encart": {
+    "titre": {
+      "fr": "Non publié",
+      "en": "Not released"
+    },
+    "texte": {
+      "fr": "Ce court métrage n'est pas sorti sur nos réseaux. Nous l'avons tourné en deux temps, à un mois d'écart, avec plusieurs modèles d'image et de vidéo, et ça se voit : les visages changent d'un plan à l'autre, la texture change d'une saison à l'autre, certains raccords ne tiennent pas. Nous l'avons jugé en dessous de ce que nous voulons sortir. On le montre ici tel quel, parce qu'il nous a appris comment ne plus travailler : une seule campagne, une seule chaîne d'outils, des visages et un lieu fixés avant de générer quoi que ce soit.",
+      "en": "This short film was not released on our social channels. We shot it in two rounds, a month apart, with several image and video models, and it shows: faces change from shot to shot, the texture shifts from one season to the next, and some cuts do not hold. We judged it below what we want to release. We show it here as it is, because it taught us how not to work: one campaign, one tool chain, faces and location locked before generating anything."
+    }
+  }
+}

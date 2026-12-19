@@ -231,6 +231,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
 .block--sources li { color: var(--ink-2); }
 .block--sources ul { margin: 0; padding-left: 18px; }
 .block__note { color: var(--muted); font-size: 15px; }
+.block--encart { padding: 20px 22px; border: 1px solid var(--line); border-left: 3px solid var(--ink); background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.block--encart > h2 { font-family: var(--label); font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); }
+.block--encart p { color: var(--ink-2); max-width: 62ch; }
 .steps { display: grid; gap: 18px; }
 .steps h3 { font-size: 15px; font-family: var(--label); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
 .steps p { color: var(--ink-2); max-width: 62ch; }

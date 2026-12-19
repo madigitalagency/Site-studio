@@ -68,6 +68,8 @@ const pieces = defineCollection({
     }),
     // Masters dans le coffre (chemins relatifs à Claude/), lus par `npm run media`
     sources_media: z.record(z.any()).optional(),
+    // Encart affiché en tête de fiche (ex. pièce non publiée sur les réseaux, avec ses raisons)
+    encart: z.object({ titre: bilingue, texte: bilingue }).optional(),
     coulisses: coulisses.optional(),
     notions: z.array(z.string()).default([]),
     carnet: z.string().nullable().default(null),

@@ -25,6 +25,8 @@
     "description": { "fr": "À ÉCRIRE", "en": "À ÉCRIRE" } },
   { "id": "objet-in-universe", "nom": { "fr": "Objet in-universe", "en": "In-universe object" }, "gabarit": "court", "orientation": "4:5", "duree_type": "image",
     "description": { "fr": "À ÉCRIRE", "en": "À ÉCRIRE" } },
+  { "id": "court-metrage", "nom": { "fr": "Court métrage", "en": "Short film" }, "gabarit": "video", "orientation": "9:16", "duree_type": "45 s - 3 min",
+    "description": { "fr": "À ÉCRIRE", "en": "À ÉCRIRE" } },
   { "id": "teaser", "nom": { "fr": "Teaser", "en": "Teaser" }, "gabarit": "video", "orientation": "9:16", "duree_type": "6-20 s",
     "description": { "fr": "À ÉCRIRE", "en": "À ÉCRIRE" } }
 ]

@@ -55,6 +55,13 @@ const descMeta = titreSeul && serie ? `${t(lang, serie.data.titre)}, ${numero(p.
         </ul>
       </header>
 
+      {p.encart && (
+        <aside class="block block--encart" aria-labelledby="encart-titre">
+          <h2 id="encart-titre">{t(lang, p.encart.titre)}</h2>
+          <p>{t(lang, p.encart.texte)}</p>
+        </aside>
+      )}
+
       {p.media.planches && <Planches piece={piece} lang={lang} />}
 
       {p.sources.length > 0 && (
