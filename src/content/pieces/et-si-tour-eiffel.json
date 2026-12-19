@@ -1,0 +1,102 @@
+{
+  "orientations": [
+    "9:16"
+  ],
+  "langues": [
+    "fr"
+  ],
+  "statut": "publie",
+  "une": false,
+  "roger": false,
+  "annexe": false,
+  "fiche": true,
+  "vitrine": false,
+  "media": {
+    "poster": "poster-916",
+    "v916": {
+      "fr": "v916-fr"
+    },
+    "teaser": "teaser.mp4"
+  },
+  "carnet": null,
+  "sources": [
+    {
+      "titre": "toureiffel.paris (hauteur officielle)"
+    },
+    {
+      "titre": "Mesure du mont Blanc 2026"
+    },
+    {
+      "titre": "CNES (altitudes orbitales)"
+    }
+  ],
+  "slug": "et-si-la-tour-eiffel-grandissait",
+  "titre": {
+    "fr": "Et si la tour Eiffel grandissait d'un mètre par jour ?",
+    "en": "What if the Eiffel Tower grew one metre a day?"
+  },
+  "pitch": {
+    "fr": "Un mètre par jour, c'est tout. Dans un an et quatre mois, elle dépasse Burj Khalifa ; à 23 ans, l'Everest. Et la chute est vraie.",
+    "en": "One metre a day, that's all. In a year and four months she passes Burj Khalifa; at 23 years, Everest. And the punchline is true."
+  },
+  "format": "micro-serie",
+  "univers": [
+    "animation-stylise",
+    "reel-documentaire"
+  ],
+  "rendu": "animation-stylise",
+  "duree_s": {
+    "fr": 35.2
+  },
+  "date_publication": "2026-12-17",
+  "heure_publication": "18:04",
+  "sources_media": {
+    "v916-fr": "C:/Users/moura/Dropbox/Perso/Claude/Claude/07_VIDEOS_IA/01_STUDIO/Series/Explainer_Et_si_T10/eiffel/00_final/Et_si_Tour_Eiffel_grandissait_FINAL_2026-12-11.mp4"
+  },
+  "notions": [
+    "voix-de-synthese",
+    "vitesse-a-l-ecran"
+  ],
+  "liens": {
+    "instagram": "https://www.instagram.com/reel/DhDxwF3Na76/",
+    "tiktok": null
+  },
+  "mention_ia": {
+    "fr": "Animation et voix réalisées avec l'IA, dirigées par un humain. Chiffres sourcés.",
+    "en": "Animation and voice made with AI, directed by a human. Figures sourced."
+  },
+  "coulisses": {
+    "texte": {
+      "fr": "**L'idée.** Un format venu des explainers anglophones (« What if… ») qui n'avait pas d'équivalent repéré en français : une question absurde, un compteur, des repères d'échelle, et une chute vraie.\n\n**Ce qui était difficile.** Les chiffres. Chaque palier (Montparnasse, Burj Khalifa, mont Blanc, Everest, l'espace) a été vérifié avant d'écrire la voix, puis l'animation a été construite à l'échelle, image par image, pour que la tour et ses repères restent justes à l'écran.\n\n**Ce qu'on a appris.** Aucun crédit vidéo : l'animation est entièrement écrite en code, la voix est synthétique. Une deuxième version en images générées a été faite pour comparer ; elle est plus spectaculaire, moins précise.",
+      "en": "**The idea.** A format borrowed from English-language explainers (\"What if…\") with no French equivalent we could find: an absurd question, a counter, landmarks for scale, and a true punchline.\n\n**What was hard.** The numbers. Each step (Montparnasse, Burj Khalifa, Mont Blanc, Everest, space) was checked before the voice was written, then the animation was built to scale, frame by frame, so the tower and its landmarks stay accurate on screen.\n\n**What we learned.** No video credits: the animation is written entirely in code, the voice is synthetic. A second version made with generated images was produced for comparison; it is more spectacular, less precise."
+    },
+    "genere": {
+      "fr": [
+        "voix",
+        "décors d'ambiance"
+      ],
+      "en": [
+        "voice",
+        "background sets"
+      ]
+    },
+    "manuel": {
+      "fr": [
+        "écriture",
+        "vérification des chiffres",
+        "animation en code",
+        "montage"
+      ],
+      "en": [
+        "writing",
+        "fact-checking",
+        "animation in code",
+        "editing"
+      ]
+    },
+    "chiffre": {
+      "fr": "0 crédit vidéo, 6 brouillons, 35 s.",
+      "en": "0 video credits, 6 drafts, 35 s."
+    }
+  }
+}

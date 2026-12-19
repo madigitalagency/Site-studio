@@ -43,11 +43,11 @@
     "teaser": "teaser.mp4"
   },
   "sources_media": {
-    "musique": "02_DOMAINES_VIE/06_MA_Digital_Agency/Studio/Varenne/Production/Nothing Shows-BO_Varenne.wav",
+    "musique": "07_VIDEOS_IA/01_STUDIO/Series/Varenne/Commun/Musique/Nothing Shows-BO_Varenne.wav",
     "images": [
-      "02_DOMAINES_VIE/06_MA_Digital_Agency/Studio/Varenne/Production/Episode-01/images/planche5_nuit.png",
-      "02_DOMAINES_VIE/06_MA_Digital_Agency/Studio/Varenne/Production/2026-09-22_scene-cafe-parisien.png",
-      "02_DOMAINES_VIE/06_MA_Digital_Agency/Studio/Varenne/Production/Episode-08/images/planche5.png"
+      "07_VIDEOS_IA/01_STUDIO/Series/Varenne/Roman-photo/Episode-01/images/planche5_nuit.png",
+      "07_VIDEOS_IA/01_STUDIO/Series/Varenne/Commun/2026-09-22_scene-cafe-parisien.png",
+      "07_VIDEOS_IA/01_STUDIO/Series/Varenne/Roman-photo/Episode-08/images/planche5.png"
     ],
     "montage": "studio-site/scripts/generique.mjs + work/generique-varenne.json"
   },

@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 
 import { join } from 'node:path';
 import sharp from 'sharp';
 
-const COFFRE = 'C:/Users/moura/Dropbox/Perso/Claude/Claude/02_DOMAINES_VIE/06_MA_Digital_Agency/Studio/Varenne/Production';
+const COFFRE = 'C:/Users/moura/Dropbox/Perso/Claude/Claude/07_VIDEOS_IA/01_STUDIO/Series/Varenne/Production';
 const eps = process.argv.slice(2).map(Number);
 const liste = eps.length ? eps : [1, 2, 3, 4, 5, 6, 7];
 
