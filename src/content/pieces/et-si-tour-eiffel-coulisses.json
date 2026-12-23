@@ -1,0 +1,90 @@
+{
+  "orientations": [
+    "9:16"
+  ],
+  "langues": [
+    "fr"
+  ],
+  "statut": "publie",
+  "une": false,
+  "roger": false,
+  "annexe": false,
+  "fiche": true,
+  "vitrine": false,
+  "media": {
+    "poster": "poster-916",
+    "v916": {
+      "fr": "v916-fr"
+    },
+    "teaser": "teaser.mp4"
+  },
+  "carnet": null,
+  "sources": [],
+  "slug": "et-si-la-tour-eiffel-coulisses",
+  "titre": {
+    "fr": "Code ou IA ? Les coulisses de la tour Eiffel",
+    "en": "Code or AI? Behind the Eiffel Tower"
+  },
+  "pitch": {
+    "fr": "La même tour Eiffel, fabriquée deux fois : animée en code, chaque chiffre est à l'échelle ; en images générées, elle est plus spectaculaire, mais moins précise.",
+    "en": "The same Eiffel Tower, made twice: animated in code, every figure is to scale; with generated images, it is more spectacular but less precise."
+  },
+  "format": "making-of",
+  "univers": [
+    "animation-stylise"
+  ],
+  "rendu": "animation-stylise",
+  "duree_s": {
+    "fr": 17.2
+  },
+  "date_publication": "2026-12-21",
+  "heure_publication": "19:13",
+  "sources_media": {
+    "v916-fr": "C:/Users/moura/Dropbox/Perso/Claude/Claude/07_VIDEOS_IA/01_STUDIO/Series/Explainer_Et_si_T10/eiffel/00_final/Et_si_Tour_Eiffel_coulisses_deux_methodes_v2.mp4"
+  },
+  "notions": [
+    "voix-de-synthese"
+  ],
+  "liens": {
+    "instagram": "https://www.instagram.com/reel/DhOFxZQOTGa/",
+    "tiktok": null
+  },
+  "mention_ia": {
+    "fr": "Animation, images et voix réalisées avec l'IA, dirigées par un humain.",
+    "en": "Animation, images and voice made with AI, directed by a human."
+  },
+  "coulisses": {
+    "texte": {
+      "fr": "**L'idée.** Montrer côte à côte les deux versions de « Et si la tour Eiffel grandissait d'un mètre par jour ? », avec la même voix et les mêmes paliers, et laisser le public choisir.\n\n**Ce qui change.** En code, la tour, le mont Blanc et l'Everest sont dessinés à l'échelle. En images générées, le décor gagne en réalisme, mais les proportions ne sont plus garanties.\n\n**Le montage.** Une ouverture de trois secondes et demie rappelle le film d'origine, pour que la comparaison se comprenne sans l'avoir vu.",
+      "en": "**The idea.** Show the two versions of \"What if the Eiffel Tower grew one metre a day?\" side by side, with the same voice and the same steps, and let viewers choose.\n\n**What changes.** In code, the tower, Mont Blanc and Everest are drawn to scale. With generated images, the scenery looks more real, but the proportions are no longer guaranteed.\n\n**The edit.** A three-and-a-half-second opening recalls the original film, so the comparison makes sense even if you have not seen it."
+    },
+    "genere": {
+      "fr": [
+        "voix",
+        "images de la version 2"
+      ],
+      "en": [
+        "voice",
+        "images in version 2"
+      ]
+    },
+    "manuel": {
+      "fr": [
+        "écriture",
+        "vérification des chiffres",
+        "animation en code",
+        "montage"
+      ],
+      "en": [
+        "writing",
+        "fact-checking",
+        "animation in code",
+        "editing"
+      ]
+    },
+    "chiffre": {
+      "fr": "2 méthodes, 17 secondes.",
+      "en": "2 methods, 17 seconds."
+    }
+  }
+}
