@@ -1,0 +1,111 @@
+{
+  "orientations": [
+    "9:16"
+  ],
+  "langues": [
+    "fr"
+  ],
+  "statut": "publie",
+  "une": false,
+  "roger": false,
+  "annexe": false,
+  "fiche": true,
+  "vitrine": false,
+  "media": {
+    "poster": "poster-916",
+    "v916": {
+      "fr": "v916-fr"
+    },
+    "teaser": "teaser.mp4"
+  },
+  "carnet": null,
+  "sources": [
+    {
+      "titre": "RATP, plan de sobriété en eau",
+      "url": "https://ratpgroup.com/en/transcription-our-water-sobriety-plan/"
+    },
+    {
+      "titre": "Règlement d'exécution (UE) 2019/1262 (ailante)",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2019/1262/oj"
+    },
+    {
+      "titre": "toureiffel.paris (campagnes de peinture)",
+      "url": "https://www.toureiffel.paris/en/the-monument/painting-eiffel-tower"
+    },
+    {
+      "titre": "Alan Weisman, Homo disparitus (2007)"
+    },
+    {
+      "titre": "Photo de Pripiat : jeepeg, Wikimedia Commons, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ukraine,_Kyyivska,_Prypyat,_Prypiat,_prospekt_Lenina,_22_WMID6452665.jpg"
+    }
+  ],
+  "slug": "et-si-paris-sans-humains",
+  "titre": {
+    "fr": "Et si tous les humains disparaissaient de Paris ?",
+    "en": "What if every human vanished from Paris?"
+  },
+  "pitch": {
+    "fr": "Le métro prend l'eau dès le deuxième jour, la rouille ronge la tour Eiffel, les ponts finissent dans la Seine. Et le dernier monument debout n'est pas celui que vous croyez.",
+    "en": "The metro starts flooding on day two, rust eats away at the Eiffel Tower, the bridges end up in the Seine. And the last monument standing is not the one you think."
+  },
+  "format": "micro-serie",
+  "univers": [
+    "animation-stylise",
+    "reel-documentaire"
+  ],
+  "rendu": "photorealiste",
+  "duree_s": {
+    "fr": 39.8
+  },
+  "date_publication": "2026-12-23",
+  "heure_publication": "19:10",
+  "sources_media": {
+    "v916-fr": "C:/Users/moura/Dropbox/Perso/Claude/Claude/07_VIDEOS_IA/01_STUDIO/Series/Explainer_Et_si_T10/paris/00_final/Et_si_Paris_sans_humains_v4_plaque_2026-12-19.mp4"
+  },
+  "notions": [
+    "voix-de-synthese"
+  ],
+  "liens": {
+    "instagram": "https://www.instagram.com/reel/DhTPS1AM_pj/",
+    "tiktok": null
+  },
+  "mention_ia": {
+    "fr": "Décors générés et voix réalisés avec l'IA, dirigés par un humain. La photo de Pripiat est authentique.",
+    "en": "Generated sets and voice made with AI, directed by a human. The photo of Pripyat is authentic."
+  },
+  "coulisses": {
+    "texte": {
+      "fr": "**L'idée.** Deuxième « Et si » du Studio, après la tour Eiffel : un compteur qui s'emballe, du jour 1 à l'an 1 million, et une chute que l'on ne voit pas venir.\n\n**Ce qui était difficile.** Séparer le vérifié du projeté. L'eau pompée sous le métro, l'ailante interdit dans l'Union européenne et la forêt de Pripiat sont documentés ; l'inondation des tunnels, la chute des ponts et la survie du bronze sont des projections, inspirées des travaux d'Alan Weisman. Les affirmations les plus fragiles de la première version ont été retirées du texte.\n\n**Le parti pris.** Les compteurs et les titres reprennent la plaque de rue parisienne. Au milieu des décors générés, une vraie photo, signalée à l'écran : Pripiat, vidée de ses habitants en 1986.",
+      "en": "**The idea.** The Studio's second \"What if\", after the Eiffel Tower: a counter that runs away, from day 1 to year 1 million, and an ending you don't see coming.\n\n**What was hard.** Separating what is verified from what is projected. The water pumped from under the metro, the tree of heaven banned in the European Union and the forest of Pripyat are documented; the flooded tunnels, the falling bridges and the surviving bronze are projections, inspired by the work of Alan Weisman. The shakiest claims of the first version were cut from the script.\n\n**The choice.** Counters and titles borrow the look of Paris street signs. Among the generated sets, one real photo, labelled on screen: Pripyat, emptied of its inhabitants in 1986."
+    },
+    "genere": {
+      "fr": [
+        "voix",
+        "décors de Paris abandonné"
+      ],
+      "en": [
+        "voice",
+        "sets of abandoned Paris"
+      ]
+    },
+    "manuel": {
+      "fr": [
+        "écriture",
+        "vérification des faits",
+        "animation en code",
+        "montage"
+      ],
+      "en": [
+        "writing",
+        "fact-checking",
+        "animation in code",
+        "editing"
+      ]
+    },
+    "chiffre": {
+      "fr": "6 décors générés, 2 vraies photos, 40 s.",
+      "en": "6 generated sets, 2 real photos, 40 s."
+    }
+  }
+}
